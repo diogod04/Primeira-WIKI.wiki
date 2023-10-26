@@ -2,7 +2,7 @@
 
 Acima está um título de nível 1 (criado utilizando um #)
 
-##Parágrafos
+## Parágrafos
 
 A palavra Parágrafo é um título de nível 2 (dois ##)
 
