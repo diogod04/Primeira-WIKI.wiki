@@ -75,12 +75,12 @@ repositório
 
 #### Links de referência
 
-O link para a [Universidade do Algarve][ualg], ou para o [github][1],
+O link para a [Universidade do Algarve][ualg], ou para o [Github][1],
 ou para [google].
 
 [ualg]: https://www.ualg.pt
 [google]: https://google.com
-[1]: httpps://github.com
+[1]: https://github.com
 
  
 ## Imagens
