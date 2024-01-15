@@ -90,9 +90,9 @@ ou para [google].
 
 ## São fortes e implacáveis 
 
-* herois
-  + poder
-    - aranha
+* 1.1 herois
+  + 1.2 poder
+    - 1.3 aranha
  
 
 
