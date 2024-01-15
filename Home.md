@@ -43,7 +43,7 @@ Pode-se "misturar" símbolos diferentes na mesma lista, mas o mais "comum" é us
 * _itálico_, escrevendo o texto entre dois _
 * **negrito**, utilizando dois ** no inicio e dois ** no
 fim
-* ~~~rasurado~~, é obtido com dois ~~ no inicio e dois ~~
+* ~~rasurado~~, é obtido com dois ~~ no inicio e dois ~~
 no fim
 * ``fonte monoespacada´´
 
