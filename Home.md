@@ -90,11 +90,10 @@ ou para [google].
 
 ## São fortes e implacáveis 
 
-* 1.1 herois
-  + 1.1 poder
-  + 1.2 oiii
-    
-* 1.2 viloes 
+1. herois
+   1.1. poder
+   1.2. oiii
+2. viloes 
     
  
 
