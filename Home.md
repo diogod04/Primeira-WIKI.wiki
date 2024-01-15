@@ -40,7 +40,7 @@ Pode-se "misturar" símbolos diferentes na mesma lista, mas o mais "comum" é us
 
 ### Formatação
 
-* _itálico_, escrevendo o texto entre dois _
+* _itálico_ , escrevendo o texto entre dois _
 * **negrito**, utilizando dois ** no inicio e dois ** no
 fim
 * ~~rasurado~~, é obtido com dois ~~ no inicio e dois ~~
@@ -90,11 +90,7 @@ ou para [google].
 
 ## São fortes e implacáveis 
 
-1. herois
-2. poder
-3. oii
-  1. viloes 
-  2. oii 
+
  
 
 
