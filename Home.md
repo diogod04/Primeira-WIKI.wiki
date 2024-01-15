@@ -87,15 +87,10 @@ ou para [google].
 
 
 
+![asus](https://github.com/diogod04/Primeira-WIKI/assets/149081650/61070dcd-05cc-443d-8080-94c5ce51c330)
 
 
  
 
-
-> tu 
-
-> es 
-
-> gay
 
  
