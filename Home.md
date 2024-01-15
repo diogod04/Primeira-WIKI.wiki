@@ -93,7 +93,9 @@ ou para [google].
 
 
 > tu 
+
 > es 
+
 > gay
 
  
