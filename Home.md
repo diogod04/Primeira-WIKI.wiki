@@ -91,8 +91,10 @@ ou para [google].
 ## São fortes e implacáveis 
 
 * 1.1 herois
-  + 1.2 poder
-    - 1.3 aranha
+  + 1.1 poder
+    
+* 1.2 viloes 
+    
  
 
 
