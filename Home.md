@@ -40,7 +40,7 @@ Pode-se "misturar" símbolos diferentes na mesma lista, mas o mais "comum" é us
 
 ### Formatação
 
-* _itálico_ , itálico escrevendo o texto entre dois _ 
+* _itálico_ , escrevendo o texto entre dois _ 
 * **negrito**, utilizando dois ** no inicio e dois ** no
 fim
 * ~~rasurado~~, é obtido com dois ~~ no inicio e dois ~~
