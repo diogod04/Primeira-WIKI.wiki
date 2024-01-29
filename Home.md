@@ -86,13 +86,6 @@ ou para [google].
 ## Imagens
 
 
-
-**negrito**
-*itálico*
-~~tachado~~
-
-**este_texto_é_importante**
-
-***italico e negrito***
+> ola ola
 
  
