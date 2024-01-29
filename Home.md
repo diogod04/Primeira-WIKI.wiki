@@ -90,7 +90,9 @@ ou para [google].
 **negrito**
 *itálico*
 ~~tachado~~
-** este_texto_é_importante **
+
+**este_texto_é_importante**
+
 ***italico e negrito***
 
  
