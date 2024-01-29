@@ -85,10 +85,10 @@ ou para [google].
  
 ## Imagens
 
-bom dia [^2]
+bom dia [^2].
 
-bom dia [^1]
+bom dia [^1].
 
-[^1]: bom dia
+[^1]: bom dia.
 
-[^2]: bom dia
+[^2]: bom dia.
