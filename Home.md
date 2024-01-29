@@ -85,11 +85,6 @@ ou para [google].
  
 ## Imagens
 
-
-> ola ola
-* cebolas
-* batatas
-* fruta
-   + pera
-   + maça
-     - caroço 
+| numero de telefone | nome  | sitio  |
+| ------------------ | ----- | ------ |
+| 926096146          | Diogo | Tavira |
