@@ -87,12 +87,10 @@ ou para [google].
 
 
 
-# Olá
+**negrito**
+*itálico*
+~~tachado~~
 
-## olá
-
-### olá
- 
-
+***italico e negrito***
 
  
