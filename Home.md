@@ -87,9 +87,9 @@ ou para [google].
 
 
 > ola ola
-1. cebolas
-2. batatas
-3. fruta
-   1. pera
-   2. maça
- 
+* cebolas
+* batatas
+* fruta
+   + pera
+   + maça
+     - caroço 
