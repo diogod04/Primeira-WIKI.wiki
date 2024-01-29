@@ -85,4 +85,10 @@ ou para [google].
  
 ## Imagens
 
-![uma imagem](https://th.bing.com/th/id/R.0c054ce0044dbd90e81824d42df3be94?rik=ilZIc7sx47FNkA&riu=http%3a%2f%2fwww.golosolandia.com%2fwp-content%2fuploads%2f2015%2f11%2fchocolate-551424_1920.jpg&ehk=U9yAbXF61%2fiOnEhkO4ylUBUFfCp2rd7VDEHEyR8Gyt0%3d&risl=&pid=ImgRaw&r=0)
+bom dia [^2]
+
+bom dia [^1]
+
+[^1]: bom dia
+
+[^2]: bom dia
